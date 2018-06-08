@@ -1,0 +1,22 @@
+{| class="wikitable sortable mw-collapsible"
+|-
+! STT !! Thời gian (6/5 - 31/5) !! Công việc !! Nhận xét của mentor
+|-
+| 1 || Phase 1 || * Xây dựng và thiết lập hệ thống. <br/> <li>Thiết kế mô hình cơ sở dữ liệu.</li> || Thực hiện đúng công việc công tác đi đào tạo như lịch đề ra
+|-
+| 2 || Phase 2 || * Thiết kế các thành phần của sổ nav bar Shopee. <br/> <li> Thực hiện việc phân quyền account trong CDN.</li> || Công việc đưa ra không thực sự rõ ràng - Huân. <br/>Mentor không nắm được công việc cụ thể
+|-
+| 3 || Phase 3 + 4 || * Viết các functions cho module emReport. <br> <li> Thiết kế giao diện cho module.
+</li> <br>  <li> Một thành viên không thể tham gia dự án </li>  <li> Hoàng Phúc Aperia tham gia tập huấn sử dụng GitHub làm Kho mã nguồn dự án RoR BrSE </li> || Đạt yêu cầu
+|-
+| 4 || Phase 5 + 6 || * Hoàn thành giao diện <br/> <li> Thiết kế giao diện cho module. http://locbh.co.cc/emReport_Theme</li> || Kiểm tra tại http://locbh.co.cc/emReport_Theme không thấy hoạt động. <br/>Hoàng Sơn BrSE. Đã xem phần giao diện tại site demo tuy nhiên phần giao diện không đầy đủ tính năng như giao diện đã test. Thiếu phần admin tool ở footer site(Charlie Beats và March). Kết thúc đào tạo
+|-
+| 5 || Phase 7 + 8 || * Đã hoàn thiện hết các thành phần <br/> <li> Tôi ưu hoá code & theme</li> || Thực hiện đúng, bắt đầu liên lạc PM chạy nước rút giai đoạn hoàn thiện migrating trước 10/06
+|- 
+| 6 || Ngày 1/6 || * Phát hành demo 1.0 || Phải đưa link phát hành để Memtor và PM có thể nắm tình hình (Huy)
+|-
+| 7 || Ngày 8/6|| * Cập nhật chức năng sửa thông tin aside và chuỗi cloud logistics <br/> <li> Đưa ứng dụng ra mắt các SASS, LESS và thuyết trình - Hoàng Phúc || Đã test trên Aperia. OK
+|-
+|}
+
+''Thường xuyên liên lạc trao đổi với mentor và PM''
